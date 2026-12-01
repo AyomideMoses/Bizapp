@@ -7,6 +7,18 @@ load_dotenv()
 BUSINESS_NAME = "Emmason Laundry Services"
 BUSINESS_ADDRESS = "23 Adu Street behind Bradford Hotel, Merit Junction, Lagos State"
 BUSINESS_PHONE = "080 6348 7679"
+BANK_ACCOUNTS = [
+    {
+        "bank": "OPay",
+        "account_name": "Shonde Emmanuel Sunday",
+        "account_number": "8063487679",
+    },
+    {
+        "bank": "Fidelity Bank",
+        "account_name": "Shonde Emmanuel Sunday",
+        "account_number": "60172998850",
+    },
+]
 FOOTER_NOTE = "Thank you for your patronage. Items not collected within 30 days are not our responsibility."
 
 
@@ -38,8 +50,11 @@ WHATSAPP_TEMPLATES = {
         "{balance_line} Thank you for choosing {business}!"
     ),
     "balance": (
-        "Hello {name}, a friendly reminder from {business}: {balance} is outstanding "
-        "on order {invoice} (total {total}). Kindly pay at your earliest convenience. Thank you."
+    "Hello {name}, a friendly reminder from {business}: "
+    "{balance} is outstanding on order {invoice} (total {total}).\n\n"
+    "You can pay using either of our accounts:\n"
+    "{payment_details}\n\n"
+    "Please use your invoice number as payment narration. Thank you."
     ),
     "delayed": (
         "Hello {name}, we are sorry your order {invoice} is not ready yet. "

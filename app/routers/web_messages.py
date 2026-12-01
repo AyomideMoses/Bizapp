@@ -57,6 +57,11 @@ def build_values(order) -> dict:
         "amount": naira(latest.amount) if latest else "",
         "items": items,
         "due": order.due_date.strftime("%a %d %b, %I:%M %p") if order.due_date else "soon",
+        "payment_details": "\n".join(
+         f'{account["bank"]}: {account["account_name"]} - '
+         f'{account["account_number"]}'
+    for account in config.BANK_ACCOUNTS
+),
     }
 
 def order_log(order_id: int):
