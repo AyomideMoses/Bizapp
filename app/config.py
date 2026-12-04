@@ -16,7 +16,7 @@ BANK_ACCOUNTS = [
     {
         "bank": "Fidelity Bank",
         "account_name": "Shonde Emmanuel Sunday",
-        "account_number": "60172998850",
+        "account_number": "6017299850",
     },
 ]
 FOOTER_NOTE = "Thank you for your patronage. Items not collected within 30 days are not our responsibility."
